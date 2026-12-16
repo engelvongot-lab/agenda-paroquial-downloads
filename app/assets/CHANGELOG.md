@@ -1,5 +1,10 @@
 # Novidades do Agenda Paroquial
 
+## 2.4.0 (16/12/2026)
+- Na tela de login, os 3 pontinhos abrem direto o "Sobre o app".
+- Organização interna do código, sem mudar o que aparece nas telas: pastas por assunto, acesso ao banco de dados num lugar só, telas grandes divididas em partes menores e perfis de usuário mais bem definidos.
+- Documentação técnica do app (docs/arquitetura.md).
+
 ## 2.3.1 (16/12/2026)
 - Em "Sobre o app": nova linha "Criação" (01/12/2026), e "Última revisão" passa a mostrar sozinha a data da versão instalada.
 
