@@ -1,5 +1,19 @@
 # Novidades do Agenda Paroquial
 
+## 2.6.0 (16/12/2026)
+- Calendário litúrgico: cada dia mostra a cor do tempo litúrgico (faixa embaixo do dia) e, ao escolher o dia, o tempo e a celebração. Inclui as solenidades e festas (Páscoa calculada pelo app) e as festas da paróquia: Santa Rita (22/05) e Santo Expedito (19/04).
+- Agenda em PDF: botão na tela inicial gera a agenda da semana ou do mês com o brasão, para imprimir ou compartilhar.
+- Configurações da paróquia (Suporte, Pároco, Diácono e Coord. Geral): cadastrar novos locais e pastorais e desativar os que não são mais usados, sem precisar de versão nova.
+- Histórico de alterações (Suporte e Pároco): quem criou, alterou ou excluiu cada evento ou cadastro, quando e o que mudou.
+- Avisos no celular (Android): toda manhã, lembrete dos eventos de amanhã e aviso do que foi criado, alterado ou cancelado nas suas pastorais. Pode ser desligado no menu da conta.
+
+## 2.5.0 (16/12/2026)
+- Minha agenda: na tela inicial, escolha ver Todos, Minhas pastorais, Onde fui mencionado ou Criados por mim, e filtre por uma pastoral. O app lembra a última escolha.
+- Próximos eventos: lista dos próximos 30 dias, agrupada por dia (botão na barra de cima). No computador, com a janela larga, o calendário e a lista aparecem lado a lado. O calendário também pode mostrar só a semana.
+- Adicionar à minha agenda: em cada evento, um botão leva o compromisso para o Google Agenda ou para outro calendário (Outlook, iPhone, Samsung), com lembrete 1 hora antes.
+- Busca: lupa na barra de cima para achar eventos dos próximos 12 meses pelo nome, descrição ou local, sem precisar de acentos.
+- As artes são reduzidas antes do envio (no celular), e os erros de envio de imagem ou PDF aparecem em português.
+
 ## 2.4.0 (16/12/2026)
 - Na tela de login, os 3 pontinhos abrem direto o "Sobre o app".
 - Organização interna do código, sem mudar o que aparece nas telas: pastas por assunto, acesso ao banco de dados num lugar só, telas grandes divididas em partes menores e perfis de usuário mais bem definidos.
