@@ -1,5 +1,10 @@
 # Novidades do Agenda Paroquial
 
+## 2.7.0 (17/12/2026)
+- Tema escuro: no menu da conta, em "Tema", escolha Automático (segue o aparelho), Claro ou Escuro. Muda na hora, sem reiniciar o app.
+- Cores do app no roxo do ícone e do brasão da paróquia, no lugar do azul.
+- Textos, cartões, calendário e janelas revisados para ficarem legíveis nos dois temas.
+
 ## 2.6.0 (16/12/2026)
 - Calendário litúrgico: cada dia mostra a cor do tempo litúrgico (faixa embaixo do dia) e, ao escolher o dia, o tempo e a celebração. Inclui as solenidades e festas (Páscoa calculada pelo app) e as festas da paróquia: Santa Rita (22/05) e Santo Expedito (19/04).
 - Agenda em PDF: botão na tela inicial gera a agenda da semana ou do mês com o brasão, para imprimir ou compartilhar.
