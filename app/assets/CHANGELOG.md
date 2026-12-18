@@ -1,5 +1,11 @@
 # Novidades do Agenda Paroquial
 
+## 2.8.0 (18/12/2026)
+- Membro: a agenda mostra os eventos gerais (sem pastoral marcada), os das suas pastorais e aqueles em que foi mencionado.
+- Coordenador: além dos eventos que criou, passa a editar e excluir todos os eventos (com artes e escalas) das pastorais que coordena.
+- Histórico de alterações: Diácono e Coord. Geral também passam a ver.
+- Novo campo "Quem pode ver este evento?" na tela do evento: "Todos os usuários" ou "Só as pastorais marcadas". A escolha é obrigatória em cada evento novo. Eventos antigos sem pastoral marcada continuam visíveis para todos.
+
 ## 2.7.0 (17/12/2026)
 - Tema escuro: no menu da conta, em "Tema", escolha Automático (segue o aparelho), Claro ou Escuro. Muda na hora, sem reiniciar o app.
 - Cores do app no roxo do ícone e do brasão da paróquia, no lugar do azul.
